@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Kinetic Particles",
+  "description": "A real-time interactive 3D particle system controlled by hand gestures and Gemini Vision. Use your hands to expand, contract, and reshape the universe.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
